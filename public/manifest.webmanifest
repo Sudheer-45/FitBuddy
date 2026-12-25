@@ -1,0 +1,12 @@
+{
+ "id":"./","name":"FitBuddy","short_name":"FitBuddy","lang":"en",
+ "description":"Track meals, workouts, sleep and study sessions offline.",
+ "start_url":"./","scope":"./","display":"standalone",
+ "background_color":"#f4f7f5","theme_color":"#153f36",
+ "icons":[
+  {"src":"icon-192.png","sizes":"192x192","type":"image/png"},
+  {"src":"icon-512.png","sizes":"512x512","type":"image/png"},
+  {"src":"maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"},
+  {"src":"mark.svg","sizes":"any","type":"image/svg+xml"}
+ ]
+}
