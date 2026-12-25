@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="in.fitbuddy.dailylog" android:versionCode="5" android:versionName="6.4-preview">
+ <uses-sdk android:minSdkVersion="29" android:targetSdkVersion="34"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+ <uses-permission android:name="android.permission.FOREGROUND_SERVICE_HEALTH"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+ <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false"/>
+ <application android:allowBackup="false" android:usesCleartextTraffic="false" android:label="FitBuddy" android:icon="@drawable/mark" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+  <activity android:name=".Main" android:exported="true" android:configChanges="orientation|screenSize|keyboardHidden" android:windowSoftInputMode="adjustResize">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+  <service android:name=".Walk" android:exported="false" android:foregroundServiceType="health"/>
+  <receiver android:name=".Reminders" android:exported="false">
+   <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/></intent-filter>
+  </receiver>
+ </application>
+</manifest>
