@@ -1,0 +1,15 @@
+node_modules/
+dist/
+work/
+outputs/
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.apk
+*.idsig
+*.zip
+*.log
+*.key
+supabase/.temp/

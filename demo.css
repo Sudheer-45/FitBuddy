@@ -1,0 +1,7 @@
+.demo{margin:14px 0;background:#edf6ef;border-radius:16px;padding:8px 12px 12px;min-height:80px}
+.demo>svg{display:block;width:100%;height:clamp(180px,26vh,255px)}
+.demoBar{display:flex;gap:6px;align-items:center}
+.demoBar button{padding:9px;background:white;min-width:34px;border-radius:10px;color:#163f35}
+.demoBar button[aria-pressed=true]{background:#163f35;color:white}
+.demoBar input{min-width:0;width:60px;flex:1;accent-color:#176e55}
+.demo small{margin-top:6px;font-size:12px;display:block;text-align:center}

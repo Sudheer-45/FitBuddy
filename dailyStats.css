@@ -1,0 +1,12 @@
+.dailyStats{background:white;border:1px solid #dbe6de;padding:clamp(10px,3vw,20px);border-radius:20px;margin:16px 0;min-width:0}
+.dailyStats .statTabs,.dailyStats .statGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.dailyStats button{padding:0 8px;min-height:40px;color:#16443a;background:#eaf2ea;border:0;border-radius:12px;justify-content:center}
+.dailyStats button[aria-pressed=true],.dailyStats .statLine button:last-child{background:#16443a;color:white}
+.dailyStats .statGrid{margin-top:12px}
+.dailyStats .statGrid>div{background:#f4f8f4;padding:10px;border-radius:12px;display:grid;align-content:space-between;gap:5px;font-size:14px}
+.dailyStats .statGrid b{font-size:18px}
+.dailyStats .statLine,.dailyStats button.statDay{display:flex;align-items:center;justify-content:space-between;gap:3px}
+.dailyStats .statLine button{font-size:22px;width:40px;min-width:0}
+.dailyStats button.statDay{width:100%;background:white;border-top:1px solid #dae7de;border-radius:0;font-size:14px}
+.dailyStats small{display:block;margin-top:10px;color:#52675f;line-height:1.5}
+.dailyStats p{margin:8px 0;font-size:14px}

@@ -1,0 +1,19 @@
+.basket{background:#f5f7f2;padding:12px;border-radius:16px;margin:12px 0}
+.basket .basketToggle{width:100%;background:#153f36;color:white}
+.basketToggle span{margin-left:auto;color:#ceff85}
+.basket section{flex-wrap:wrap}
+.basket progress{width:100%;accent-color:#23765d;margin-bottom:8px}
+.basket form{width:100%;padding:14px;margin-top:14px}
+.extraInputs{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.extraInputs label,.extraInputs input{min-width:0}
+.groceryRow,.groceryRow label{display:flex;gap:8px;align-items:center}
+.groceryRow{border-top:1px solid #dfe6dc;padding:4px 0}
+.groceryRow label{flex:1;margin:0;padding:8px 0;cursor:pointer}
+.groceryRow input{accent-color:#17644c;width:18px;height:18px;flex-shrink:0}
+.groceryRow input:checked+span{text-decoration:line-through;opacity:.7}
+.groceryRow span{color:#193b32}
+.groceryRow b{font-size:14px;margin-left:auto;max-width:45%}
+.aisle h4{margin-bottom:8px}
+.manualNotice{background:#fff1de;padding:12px;border-radius:12px;margin:12px 0}
+.basket button{font-size:13px;padding:10px}
+

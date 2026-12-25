@@ -1,0 +1,18 @@
+.dailyCue{width:100%;margin:16px 0;background:#e5f2d6;text-align:left}
+.dailyCue span{flex:1;color:#153f36}
+.coach{max-width:790px}
+.coach form{display:flex;align-items:center;width:100%;padding:8px;gap:8px}
+.coach form input:not([type=checkbox],[hidden]){margin:0;min-width:0;flex:1;border:0}
+.coach form button,.topics button[aria-pressed=true]{background:#153f36;color:white}
+.topics{display:flex;gap:7px;flex-wrap:wrap;margin:14px 0}
+.topics button{padding:9px 13px}
+.coach .asked{margin-left:auto;width:fit-content;padding:12px;background:#e1ecdf;border-radius:14px}
+.coach .response{padding:24px;background:#153f36;color:white;border-radius:22px}
+.response small{color:#ceff85}
+.response p{color:#f2fbf5;font-size:16px;line-height:1.55}
+.response button{background:#ceff85;color:#153f36}
+.coachGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:12px}
+.coachGrid>div{background:white;border:1px solid #dde7de;padding:18px;border-radius:18px}
+.coach p{line-height:1.5}
+.localRewrite{margin:14px 0}
+@media(max-width:620px){nav.tabs{width:96%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}nav.tabs button{font-size:13px;padding:9px 0}.coach section{flex-wrap:wrap}.coach .response{padding:18px}.dailyCue{font-size:12px;padding:12px 8px}}

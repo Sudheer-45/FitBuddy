@@ -1,0 +1,12 @@
+.player{max-width:600px;padding-bottom:28px}
+.player fieldset{padding:0;border:0;min-width:0;margin:0}
+.player .actions button{flex:1 1 auto}
+.player .panel section{padding:12px 0;border-bottom:1px solid #edf0ec}
+.player .dial{width:164px;aspect-ratio:1;border-radius:50%;padding:8px;margin:14px auto 22px}
+.dial>div{background:#153f36;border-radius:50%;height:100%;display:grid;place-content:center;text-align:center}
+.dial small{justify-content:center;color:#ceff85}
+.dial b{font:700 38px system-ui;font-variant-numeric:tabular-nums}
+.player .progressBox strong{font-weight:500}
+.player .panel ol{padding-left:22px}
+.player .panel li::marker{color:#267853;font-weight:700}
+@media(max-width:500px){.player .actions button{font-size:13px;padding:12px 9px}.player .dial{width:142px}}

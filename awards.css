@@ -1,0 +1,27 @@
+.streakLink{width:100%;background:#fff0d9;color:#7a4218;margin:14px 0}
+.streakLink span{margin-left:auto;display:flex;gap:6px;align-items:center;color:inherit}
+.awards section{flex-wrap:wrap}
+.awards h1{font-size:28px}
+.streakPanel,.otherRuns>div,.nextBadge,.badgeGrid>div{padding:20px;border-radius:20px;background:white;border:1px solid #e1e8df}
+.streakPanel{background:#153f36;color:white;margin:16px 0}
+.streakPanel h2{font-size:34px}
+.streakPanel small,.fortnight span{color:#d9eee3}
+.fortnight,.otherRuns,.badgeGrid{display:grid;grid-template-columns:repeat(14,1fr);gap:8px}
+.fortnight{margin:20px 0}
+.fortnight div{display:grid;justify-items:center;gap:6px}
+.fortnight span{font-size:11px}
+.fortnight b{display:grid;place-items:center;width:33px;height:33px;border-radius:50%;background:#30584e;font-size:14px}
+.fortnight .marked{background:#ceff85;color:#153f36}
+.fortnight div:last-child b{outline:2px solid white;outline-offset:2px}
+.otherRuns{grid-template-columns:1fr 1fr}
+.otherRuns b{display:block;margin:8px 0;font-size:21px}
+.nextBadge{background:#fff1da;margin:20px 0}
+.nextBadge p{margin:6px 0}
+.badgeGrid{grid-template-columns:repeat(auto-fit,minmax(min(100%,228px),1fr));margin:16px 0;gap:12px}
+.badgeGrid .won{background:#eaf4dc;border-color:#c4dba2}
+.badgeGrid h3{margin:15px 0 6px}
+.badgeGrid p{margin:0 0 12px;line-height:1.45}
+.badgeGrid strong{font-size:13px;color:#236440}
+.badgeGrid progress{accent-color:#227866;width:100%;height:11px}
+@media(max-width:740px){.fortnight{grid-template-columns:repeat(7,1fr);row-gap:13px}.otherRuns>div,.streakPanel{padding:14px}.otherRuns strong{font-size:14px}.streakLink{font-size:13px;padding:12px 6px}}
+@media(max-width:380px){.fortnight b{width:26px;height:26px}.fortnight{gap:6px}.streakLink{gap:5px}}

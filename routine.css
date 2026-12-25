@@ -1,0 +1,17 @@
+.routine{background:white;padding:14px;border:1px solid #dce6df;border-radius:20px;min-width:0;overflow-wrap:anywhere}
+.routine .routineHead{width:100%;background:transparent;padding:4px;justify-content:flex-start;gap:6px}
+.routineHead span{margin-left:auto;color:#316458;font-size:13px}
+.routine button{padding:10px 12px;min-height:40px}
+.routine .rTabs,.routine .rRow{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.routine .rTabs button{flex:1;white-space:nowrap;font-size:13px;padding:9px 5px;gap:5px}
+.routine .rTabs button[aria-pressed=true],.routine .rPrimary{background:#153f36;color:#fff}
+.routine progress{width:100%;accent-color:#30735a;height:14px;margin-top:6px}
+.routine form{display:grid;gap:8px;background:#f5f8f5;border:0;box-shadow:none;padding:12px;border-radius:14px;width:100%;max-width:none;max-height:none;margin:12px 0;grid-template-columns:minmax(0,1fr)}
+.routine label{display:grid;flex:1;min-width:0;font-size:13px;margin:0;gap:6px}
+.routine input{width:100%;min-width:0;margin:0;padding:10px;font-size:16px}
+.routine p{font-size:13px;line-height:1.5;color:#53695e;margin:7px 0 12px}
+.routine .rItem{padding-top:12px;border-top:1px solid #dce6df}
+.rAlert{position:fixed;z-index:9999;inset:15px auto auto 50%;transform:translateX(-50%);width:min(94%,440px);border:2px solid #40735a;box-shadow:0 12px 50px #142e2950;max-height:90dvh;overflow:auto}
+.rAlert h2{margin:10px 0}
+@media(max-width:800px){.dashboardGrid .routine{grid-column:1/-1;order:0}}
+

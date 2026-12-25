@@ -1,0 +1,29 @@
+.sleep .progressBox{background:#30365c}
+.sleep .progressBox small{margin-top:6px;color:#e3e7ff}
+.sleep .veil form{width:min(430px,100%);padding:22px}
+.sleep .veil{overflow-y:auto;align-items:safe center}
+.sleep .veil label{min-width:0}
+.sleep .veil input{min-width:0}
+.nightTimes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.nightBars{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.nightBars button{padding:8px 0;background:transparent;flex-direction:column;gap:5px;font-size:13px}
+.nightBars button:hover{background:#f4f4fc}
+.nightBars span,.nightBars small{font-size:12px}
+.nightBars i{height:122px;width:55%;background:#eff0fa;border-radius:8px;display:flex;align-items:end}
+.nightBars em{width:100%;background:#6966b2;border-radius:8px;min-height:0}
+.nightRow{display:flex;width:100%;justify-content:space-between;text-align:left;background:white;margin:8px 0;padding:16px}
+.nightRow small{margin-top:5px;font-weight:400}
+.nightRow div:last-child{text-align:right}
+.nightRow div:last-child small{justify-content:end}
+@media(max-width:395px){nav.tabs button{padding:10px 5px;font-size:12px}.nightBars span{font-size:10px}.sleep .veil form{padding:15px}.sleep .veil input[type=time]{padding:8px}}
+
+.sleepClock{background:#30365c;border-radius:20px;color:white;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding:18px;margin:16px 0}
+.sleepClock small{color:#e6e6ff;margin-top:6px}
+.sleepButtons{display:flex;flex-wrap:wrap;gap:8px}
+.sleepButtons button:first-child{background:#ceff85;color:#153f36}
+.sleepClock button+button{background:#494f76;color:white}
+form.sleepReview,.planner form.sleepReview{width:100%;padding:18px;margin:16px 0;border:1px solid #d6d8ed;background:white}
+.reviewGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,245px),1fr));gap:8px}
+.reviewGrid label,.reviewGrid input{min-width:0}
+.sleepReview p[role=status]{font-weight:650;color:#30365c}
+.napRow{width:100%;margin:10px 0;background:#eff0fa;color:#30365c}

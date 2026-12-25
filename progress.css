@@ -1,0 +1,52 @@
+.trends{margin-top:24px}
+.trends section{flex-wrap:wrap}
+.trends .dates{margin:15px 0;justify-content:center;gap:20px}
+.dates button{padding:7px}
+.periodButtons{display:flex;background:white;padding:4px;border-radius:14px}
+.periodButtons button{background:white;padding:9px 12px}
+.periodButtons button[aria-pressed=true]{background:#153f36;color:white}
+.metrics{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin:18px 0}
+.metrics button{display:grid;justify-content:start;gap:9px;background:white;text-align:left;padding:15px 10px;border:1px solid #e1e8e0;min-width:0}
+.metrics b{font-size:21px}
+.metrics small{font-size:11px;font-weight:500}
+.metrics button[aria-pressed=true]{background:var(--accent);color:white}
+.metrics button[aria-pressed=true] small{color:white}
+.plotCard{padding:22px;background:white;border:1px solid #e1e8e0;border-radius:22px;margin:14px 0}
+.plotCard h3{margin:10px 0}
+.plotCard progress,.plotCard input{accent-color:var(--accent);width:100%;margin:14px 0}
+.graph{display:grid;grid-template-columns:64px 1fr;margin-top:24px}
+.scale{display:flex;flex-direction:column;justify-content:space-between}
+.scale small,.axis small{font-size:12px}
+.columns{display:flex;height:180px;background:repeating-linear-gradient(to top,#e3ebe7 0 1px,transparent 1px 25%);position:relative}
+.columns button{background:transparent;flex:1;min-width:0;align-items:end;padding:0;border-radius:4px}
+.columns button:hover,.columns button[aria-pressed=true]{background:#edf2f0}
+.columns button i{display:block;width:72%;max-width:42px;min-height:3px;background:var(--accent);opacity:.58;border-radius:6px 6px 0 0}
+.columns button[aria-pressed=true] i{opacity:1}
+.columns button i.missing{background:#b7c6be;height:3px}
+.goalLine{position:absolute;left:0;right:0;border-top:2px dashed #98703d;pointer-events:none;z-index:1}
+.legend:before{content:'';display:inline-block;width:22px;border-top:2px dashed #98703d;margin:0 8px 4px 0}
+.axis{margin:8px 0 16px 64px}
+.readout,.blank{background:#f2f6f3;border-radius:15px;padding:16px}
+.readout strong{font-size:20px;margin:5px 0;color:var(--accent)}
+.readout button{background:var(--accent);color:white}
+.macroTotals{display:grid;grid-template-columns:repeat(3,1fr);text-transform:capitalize;gap:8px}
+.macroTotals strong{text-transform:none;margin-top:5px}
+@media(max-width:760px){.metrics{grid-template-columns:repeat(6,minmax(0,1fr))}.metrics button{grid-column:span 2;gap:6px}.metrics button:nth-child(-n+2){grid-column:span 3}.metrics strong{gap:4px;font-size:13px}.metrics b{font-size:17px}.plotCard{padding:16px}.trends .dates{gap:8px;font-size:14px}.graph{grid-template-columns:50px 1fr}.axis{margin-left:50px}}
+@media(max-width:520px){nav.tabs{width:96%;display:grid;grid-template-columns:1.25fr 1.2fr 1fr .8fr 1.1fr;gap:1px}nav.tabs button{min-width:0;font-size:clamp(10px,3.15vw,13px);padding:11px 0}.metrics{gap:5px}.metrics button{padding:12px 7px}.periodButtons button{font-size:12px}.metrics small{font-size:10px}}
+@media(max-width:355px){.metrics strong svg{display:none}.metrics b{font-size:15px}}
+
+.trends .workoutLine{padding:12px 0;border-bottom:1px solid #edf1ee;font-size:14px}
+.trends .workoutLine strong{font-size:13px}
+.reportsLink,.reports .exportPdf{background:#153f36;color:white;margin-top:10px}
+.reportActions{margin:16px 0}
+.reports .exportPdf{margin:0}
+.reports table{width:100%;border-collapse:collapse;text-align:left;margin:16px 0;table-layout:fixed}
+.reports th,.reports td{padding:12px 5px;border-bottom:1px solid #dae5df;font-size:14px}
+.reports td:nth-child(2){font-weight:bold;color:#17694e}
+.reports td small{font-size:12px;font-weight:400;margin-top:4px}
+.reportGrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.reportGrid .plotCard{margin:0}
+.reportGrid .plotCard:first-child{background:#153f36;color:white}
+.reportGrid ul{padding-left:18px;line-height:1.5}
+.reportGrid li{margin-top:12px}
+@media(max-width:600px){.reportGrid{grid-template-columns:1fr}.reports .dates{justify-content:space-between;gap:2px;font-size:12px}.reports td,.reports th{padding:10px 2px;font-size:12px}.reports .exportPdf{padding:10px;font-size:12px}.reports h1{font-size:23px}.reports .dates strong{max-width:66%;text-align:center}}

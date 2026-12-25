@@ -1,0 +1,123 @@
+body{background:#f4f7f5;color:#18392f;font-family:"Segoe UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+button,select,input{touch-action:manipulation}
+button{min-height:40px;transition:background-color .16s,box-shadow .16s}
+button:focus-visible,summary:focus-visible,select:focus-visible,input:focus-visible,.restore:focus-within{outline:3px solid #188769;outline-offset:3px}
+button:disabled{cursor:default}
+button:not(:disabled):active{filter:brightness(.9)}
+.appBar{background:white;border-bottom:1px solid #dde7e1}
+.appBar header{padding:14px 0;width:min(94%,1140px);margin:auto;border:0}
+.appBar header strong{font-size:24px}
+.settingsLink span{font:inherit;color:inherit}
+.appBar nav.tabs{display:flex;justify-content:center;background:white;gap:8px;padding:0 0 10px;margin:0 auto;border-radius:0;width:auto}
+.appBar .tabs button{padding:10px 15px;gap:8px;color:#52675f}
+.appBar .tabs span,.appBar .tabs small{color:inherit;font:inherit}
+.appBar .tabs small{display:none}
+.appBar .tabs button[aria-pressed=true]{background:#153f36;color:#fff}
+.appBar .tabs button[aria-pressed=true] svg{color:#ceff85}
+.appBar .tabs button[aria-pressed=false]:hover{background:#eef4ef}
+main{margin:28px auto 56px}
+main>section:first-child small{color:#54766a}
+.overview{width:min(94%,1140px)}
+.welcome{margin:0 0 18px;gap:10px;flex-wrap:wrap}
+.welcome h1{font-size:34px;letter-spacing:-1.2px;margin-bottom:0}
+.welcome nav{box-shadow:0 1px 4px #1337270d;border:1px solid #e0e9e3}
+.dashboardGrid{display:grid;grid-template-columns:minmax(0,1.34fr) minmax(0,1fr);gap:22px}
+.dashboardGrid>div{min-width:0}
+.overview article{margin:0 0 14px;gap:6%;padding:34px 5%;background:linear-gradient(105deg,#103a31,#1c5344);isolation:isolate}
+.overview article:after{display:none}
+.overview .landscape{position:absolute;right:0;bottom:0;width:45%;height:100%;z-index:-1;mask-image:linear-gradient(90deg,transparent 1%,#000 75%)}
+.overview article h2{font-size:clamp(21px,2.1vw,30px);max-width:245px}
+.overview .ring{width:clamp(124px,12vw,157px)}
+.overview .ring div{background:#133f35}
+.overview .ring b{font-size:clamp(22px,2.4vw,33px)}
+.overview aside>div,.overviewRight>.nutrition,.panel,.plotCard,.row,.exercise,.weekNav button,.tools{box-shadow:0 3px 10px #17463205;border-color:#e0e9e3}
+.overviewRight>.nutrition:first-child{margin-top:0}
+.overviewRight>.nutrition>section:first-child>strong{font-size:21px;letter-spacing:-.4px}
+.overview aside>div{padding:16px}
+.overview aside button{width:40px}
+.overview aside p{font-weight:600}
+.overview aside{gap:10px}
+.overview .stats{border-block:1px solid #e6eee9;padding-block:14px}
+.overview .produce>div{padding:13px}
+.overview .sleepClock{margin:14px 0}
+.overview .sleepClock .sleepButtons{gap:8px}
+.overview .row{flex-wrap:wrap}
+.overview .row strong{font-size:14px}
+.overview .dailyCue,.overview .streakLink{padding:14px}
+.veil,.wallet .veil,.veil:has(form[aria-label=Meal]){z-index:40;align-items:safe center;overscroll-behavior:contain}
+body:has(.veil),body:has(dialog[open]){overflow:hidden}
+.veil form{border-radius:24px;box-shadow:0 20px 60px #12342724}
+.installation{margin-top:15px;padding:12px;border:1px solid #dce6e0;border-radius:14px}
+.installation summary,.installation strong{display:flex;gap:8px;align-items:center;font-weight:600;font-size:14px}
+.installation strong{color:#25644e;margin:14px 0}
+.installation p{font-size:13px}
+@media(min-width:1180px){
+ .appBar{position:relative}
+ .appBar header{height:82px;width:96%}
+ .appBar header>small{display:none}
+ .appBar nav.tabs{position:absolute;left:46%;top:50%;transform:translate(-50%,-50%);padding:0;gap:3px}
+ .appBar .tabs button{padding:11px 12px}
+}
+@media(max-width:1000px){
+ .dashboardGrid{display:flex;flex-direction:column;gap:14px}
+ .overview{max-width:760px}
+ .overview .ring{width:148px}
+ .overview article h2{font-size:26px}
+ .overviewLeft{display:contents}
+ .overview .overviewRight{order:2}
+ .overviewLeft>section,.overviewLeft>center{order:3}
+ .overviewLeft .sleepClock,.overview .dailyCue,.overview .streakLink{margin:0}
+ .overview article{margin-bottom:0}
+ .appBar .tabs button{padding:10px}
+}
+@media(max-width:800px){
+ #root{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+ .appBar nav.tabs{position:fixed;z-index:20;bottom:0;width:100%;background:#fff;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;padding:6px 4px calc(6px + env(safe-area-inset-bottom));border-top:1px solid #dce7e1;box-shadow:0 -5px 18px #10352908}
+ .appBar .tabs button{display:flex;flex-direction:column;gap:4px;min-height:55px;font-size:12px;padding:5px 0;min-width:0}
+ .appBar .tabs button svg{width:21px;height:21px}
+ .appBar .tabs span{display:none}
+ .appBar .tabs small{display:block;font:inherit}
+ .appBar header{padding:11px 0}
+ .appBar header>small{display:none}
+ .appBar header strong{font-size:22px}
+ .appBar header strong img{width:32px}
+ .appBar .studyLink,.appBar .settingsLink{min-height:42px;padding:10px}
+ html{scroll-padding-bottom:95px}
+ main{margin-top:22px}
+ .settingsLink span{display:none}
+}
+@media(max-width:620px){
+ .overview{width:92%}
+ .welcome h1{font-size:24px}
+ .welcome nav{gap:2px;font-size:13px;padding:1px}
+ .welcome nav button{padding:5px;min-width:34px}
+ .welcome nav svg{width:19px}
+ .overview article{padding:22px 5%;gap:6%;border-radius:22px}
+ .overview .landscape{width:37%;height:79%;opacity:.6;mask-image:linear-gradient(90deg,transparent 5%,#000 100%)}
+ .overview .ring{width:clamp(92px,28vw,130px);padding:8px}
+ .overview .ring b{font-size:24px}
+ .overview article h2{font-size:21px;max-width:165px}
+ .overview article button{margin-top:12px}
+ .overview aside>div{padding:10px;border-radius:16px}
+ .overview aside{gap:7px}
+ .overview aside button{width:36px;min-height:36px}
+ .overview aside b{font-size:22px}
+ .overview .sleepClock{padding:14px}
+ .overview .dailyCue,.overview .streakLink{padding:11px}
+ .dashboardGrid{gap:11px}
+ .overview .dailyCue{font-size:12px}
+ .overview .dailyCue span{font-size:13px}
+ .overview .nutrition{padding:14px}
+ .overview .stats b{font-size:18px}
+ .overview .produce>div{padding:10px}
+ .veil{padding:10px}
+ .veil form{padding:18px}
+}
+@media(max-width:365px){
+ .overview aside>div{padding:7px}
+ .overview .landscape{opacity:.3}
+ .appBar .tabs button{font-size:11px}
+ .appBar header strong{font-size:18px}
+ .appBar header{gap:4px}
+}
+@media(prefers-reduced-motion:reduce){button{transition:none}}
